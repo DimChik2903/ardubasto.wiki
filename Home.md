@@ -7,7 +7,7 @@ Welcome to the ardubasto wiki!
 * Запуск по потенциалу +12В (Webasto Thermo Top C/E)
 * Запуск импульсом GND 1 сек (Webasto Thermo Top C/E)
 * Запуск по шине W-Bus (Webasto Thermo Top Evo C)
-* Запуск по шине Бинар
+* Запуск по шине Бинар (?)
 
 ## Основные функции
 
