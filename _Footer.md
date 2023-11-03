@@ -1,1 +1,1 @@
-Что-то не так? Хотите дополнить? пишите в [чат в Telegram](https://t.me/ardubasto)
+Что-то не так? Хотите дополнить? Пишите в [чат в Telegram](https://t.me/ardubasto)
