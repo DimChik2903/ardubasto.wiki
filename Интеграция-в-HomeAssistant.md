@@ -2,3 +2,4 @@
 
 [Здесь](https://github.com/DimChik2903/ardubasto/tree/main/software/HomeAssistant%20Templates) находятся два файла с кодом. Код из configuration.yaml копируем в configuration.yaml, там же есть код карточки для lovelace.
 
+[[[https://github.com/DimChik2903/ardubasto/blob/main/docs/images/HA_screenshot.jpg|alt=Схема]]]
